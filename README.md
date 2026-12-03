@@ -18,9 +18,9 @@ python analysis.py
 Edit the settings at the top of `analysis.py` to change the test fraction, random seed, cross-validation folds or number of random forest trees. The reported results use the default settings.
 
 ## Results
-See [metrics](results/metrics.csv) for cross-validation ROC-AUC and held-out accuracy, sensitivity, specificity and ROC-AUC.
+See [metrics](Results/metrics.csv) for cross-validation ROC-AUC and held-out accuracy, sensitivity, specificity and ROC-AUC.
 
-![ROC curves](results/roc.png)
+![ROC curves](Results/roc.png)
 
 ## Limitations
 Small historical dataset, no external validation, no prospective evaluation or subgroup analysis. Test results are descriptive and not evidence of clinical utility. AI assistance was used to develop the code and documentation; this is a learning project.
